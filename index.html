@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Rent A Car | Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="signup-card">
+    <div class="brand-section">
+        <h1 class="logo-text">JS <span>RENT A CAR</span></h1>
+        <div class="divider"></div>
+        <p class="tagline">YOUR TRUST — CAR SERVICES</p>
+    </div>
+
+    <div id="status_message"></div>
+
+    <form id="signupForm" onsubmit="return handleFormSubmit(event)">
+        <div class="row">
+            <input type="text" id="fname" placeholder="Full Name" required>
+            <input type="text" id="uname" placeholder="Username" required>
+        </div>
+        
+        <input type="email" id="email" placeholder="Email Address" required>
+        <input type="text" id="phone" placeholder="Phone Number" required>
+
+        <select id="gender" required>
+            <option value="" disabled selected>Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select>
+
+        <input type="password" id="pass" placeholder="Password" required>
+        <input type="password" id="confirm_pass" placeholder="Confirm Password" required>
+
+        <button type="submit">Create Account</button>
+    </form>
+</div>
+
+<script>
+function handleFormSubmit(event) {
+    event.preventDefault();
+    
+    const name = document.getElementById('fname').value;
+    const p1 = document.getElementById('pass').value;
+    const p2 = document.getElementById('confirm_pass').value;
+    const msg = document.getElementById('status_message');
+
+    if (p1 !== p2) {
+        msg.innerHTML = "<div class='alert error'>Passwords do not match!</div>";
+        return false;
+    }
+
+    msg.innerHTML = `<div class='alert success'>Welcome ${name}! Your account is created.</div>`;
+    document.getElementById('signupForm').reset();
+    return true;
+}
+</script>
+
+</body>
+</html>

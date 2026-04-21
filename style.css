@@ -1,0 +1,112 @@
+:root {
+    --brand-red: #e11d48;
+    --dark-bg: #000000;
+    --card-bg: #111111;
+    --text-color: #ffffff;
+    --input-fill: #1a1a1a;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--dark-bg);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.signup-card {
+    background: var(--card-bg);
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    box-shadow: 0 15px 35px rgba(225, 29, 72, 0.15);
+}
+
+.brand-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo-text {
+    color: white;
+    font-size: 26px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.logo-text span {
+    color: var(--brand-red);
+    font-weight: bold;
+}
+
+.divider {
+    height: 2px;
+    background: linear-gradient(to right, transparent, var(--brand-red), transparent);
+    margin: 10px 0;
+}
+
+.tagline {
+    color: white;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* Form Styles */
+input, select {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    background: var(--input-fill);
+    border: 1px solid #222;
+    border-radius: 6px;
+    color: white;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--brand-red);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: var(--brand-red);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #be123c;
+    box-shadow: 0 0 15px rgba(225, 29, 72, 0.4);
+}
+
+/* Messages */
+.alert {
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.success { background: #064e3b; color: #34d399; }
+.error { background: #7f1d1d; color: #fca5a5; }
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
